@@ -66,6 +66,28 @@ make it your own.
 
 [Download now!](https://github.com/smol-eggo/OTO/releases)
 
+## What's Next? ♡
+
+### v0.2.0: Touch & Riot
+
+OTO is only getting started! The next major update will focus on making the music experience accessible to more Sidephone users, regardless of which keypad they prefer.
+
+Currently planned:
+
+- Support for all Sidephone keypad tiles
+- Automatic keypad detection
+- Fully customizable button mappings
+- Touchscreen navigation
+- Optional haptic feedback
+- Improved compatibility with other Android devices
+- More little quality-of-life improvements and cute surprises
+
+Physical buttons will always remain at the heart of OTO. The goal is to give you more ways to enjoy your music without losing the simplicity, personality and retro charm that make OTO special.
+
+Community feedback, ideas and contributions are always welcome!
+
+**Same rebellion. More ways to play.** ♡
+
 ## Project philosophy
 
 Music should be an experience, not another distraction.
