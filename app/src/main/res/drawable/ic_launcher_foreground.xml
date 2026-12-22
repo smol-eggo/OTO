@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Skull outline -->
+    <path
+        android:fillColor="#181219"
+        android:pathData="M40,31 H68 V40 H76 V66 H67 V77 H41 V66 H32 V40 H40 Z" />
+
+    <!-- Skull face -->
+    <path
+        android:fillColor="#FFF6F9"
+        android:pathData="M43,34 H65 V43 H73 V63 H64 V74 H44 V63 H35 V43 H43 Z" />
+
+    <!-- Eyes and nose -->
+    <path
+        android:fillColor="#181219"
+        android:pathData="M41,47 H49 V57 H41 Z M59,47 H67 V57 H59 Z M52,61 H56 V65 H52 Z" />
+
+    <!-- Pink bow -->
+    <path
+        android:fillColor="#DF237C"
+        android:pathData="M61,29 H69 V32 H74 V29 H82 V38 H74 V35 H69 V38 H61 Z" />
+
+</vector>

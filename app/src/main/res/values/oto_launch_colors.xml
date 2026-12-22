@@ -1,0 +1,4 @@
+<resources>
+    <!-- Must match OtoTheme.background until runtime themes are implemented. -->
+    <color name="oto_launch_background">#FBD5E5</color>
+</resources>

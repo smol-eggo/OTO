@@ -1,0 +1,12 @@
+<resources>
+    <style name="Base.Theme.OTO" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/oto_launch_background</item>
+        <item name="android:windowSplashScreenBackground">@color/oto_launch_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:statusBarColor">@color/oto_launch_background</item>
+        <item name="android:navigationBarColor">@color/oto_launch_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
