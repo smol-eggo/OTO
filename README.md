@@ -36,7 +36,7 @@ No endless feeds. No clutter. Just you and your music.
 - Six customizable themes
 - Original startup animation and electronic jingle
 - Optional music-focused Android launcher
-- Last.fm integration (currently undergoing testing)
+- Last.fm integration
 
 ## Screenshots
 
