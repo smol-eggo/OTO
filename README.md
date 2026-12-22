@@ -64,7 +64,7 @@ make it your own.
 
 ## Installation
 
-The first public alpha is coming soon!
+[Download now!](https://github.com/smol-eggo/OTO/releases)
 
 ## Project philosophy
 
